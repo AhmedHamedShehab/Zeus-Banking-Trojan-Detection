@@ -1,0 +1,15 @@
+title: Suspicious Windows Run Key Persistence
+id: 7a1a8dd1-2a9a-4dd4-89d7-2c2f0b110101
+status: experimental
+description: Detects autorun Run key writes; this is generic persistence telemetry and not Zeus-specific.
+logsource:
+  category: registry_set
+  product: windows
+detection:
+  selection:
+    TargetObject|contains: '\\Software\\Microsoft\\Windows\\CurrentVersion\\Run'
+  condition: selection
+level: medium
+tags:
+  - attack.persistence
+  - attack.t1547.001

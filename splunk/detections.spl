@@ -1,0 +1,12 @@
+# Import the synthetic JSONL telemetry into Splunk as sourcetype=zeus_lab
+index=main sourcetype=zeus_lab event_type=registry_set registry_path="*CurrentVersion*Run*"
+| stats count values(image) as process values(host) as host by registry_path
+| eval detection="Suspicious Run-key persistence", mitre="T1547.001"
+
+index=main sourcetype=zeus_lab event_type=network_http method=POST
+| stats count values(domain) as domains values(destination) as destinations by host
+| eval detection="Outbound HTTP POST - investigate context", mitre="T1071.001"
+
+index=main sourcetype=zeus_lab event_type=credential_access_suspected
+| table _time host image target details
+| eval detection="Potential credential access", mitre="T1555"

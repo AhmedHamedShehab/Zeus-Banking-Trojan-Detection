@@ -1,0 +1,41 @@
+[
+  {
+    "alert_id": "ZEUS-101-00770",
+    "rule_id": "ZEUS-101",
+    "name": "Suspicious Run-key persistence",
+    "severity": "high",
+    "technique": "T1547.001",
+    "host": "WIN-LAB-01",
+    "timestamp": "2026-12-07T12:26:30.456992+00:00",
+    "event_id": "ZEUS-LAB-002",
+    "details": "A process wrote a Windows Run key; validate signer, path and change authorization.",
+    "status": "Open",
+    "created_at": "2026-12-07T12:26:32.304598+00:00"
+  },
+  {
+    "alert_id": "ZEUS-102-00772",
+    "rule_id": "ZEUS-102",
+    "name": "Browser-associated outbound HTTP POST",
+    "severity": "medium",
+    "technique": "T1071.001",
+    "host": "WIN-LAB-01",
+    "timestamp": "2026-12-07T12:26:32.456992+00:00",
+    "event_id": "ZEUS-LAB-004",
+    "details": "Correlate browser process, destination reputation and endpoint telemetry; HTTP POST alone is not malicious.",
+    "status": "Open",
+    "created_at": "2026-12-07T12:26:32.304631+00:00"
+  },
+  {
+    "alert_id": "ZEUS-103-00773",
+    "rule_id": "ZEUS-103",
+    "name": "Potential credential-access behavior",
+    "severity": "high",
+    "technique": "T1555",
+    "host": "WIN-LAB-01",
+    "timestamp": "2026-12-07T12:26:33.456992+00:00",
+    "event_id": "ZEUS-LAB-005",
+    "details": "Review process identity and protected-store access; do not infer credential theft from a single event.",
+    "status": "Open",
+    "created_at": "2026-12-07T12:26:32.304636+00:00"
+  }
+]

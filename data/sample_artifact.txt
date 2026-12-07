@@ -1,0 +1,9 @@
+SAFE SYNTHETIC ARTIFACT — NOT EXECUTABLE
+This text file is a benign stand-in used to test read-only artifact triage.
+Strings for detector unit testing only:
+GetAsyncKeyState
+InternetOpenA
+HttpSendRequestA
+RegSetValueExA
+Software\\Microsoft\\Windows\\CurrentVersion\\Run
+banking form browser

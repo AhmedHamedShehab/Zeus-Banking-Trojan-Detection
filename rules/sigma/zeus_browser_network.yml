@@ -1,0 +1,18 @@
+title: Browser Process With Suspicious Outbound HTTP POST
+id: 7a1a8dd1-2a9a-4dd4-89d7-2c2f0b110102
+status: experimental
+description: Correlation analytic; HTTP POST from a browser is common and requires context.
+logsource:
+  category: network_connection
+  product: windows
+detection:
+  selection:
+    Initiated: 'true'
+    DestinationPort:
+      - 80
+      - 443
+  condition: selection
+level: low
+tags:
+  - attack.command_and_control
+  - attack.t1071.001

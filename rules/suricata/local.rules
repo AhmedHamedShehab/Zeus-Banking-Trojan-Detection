@@ -1,0 +1,3 @@
+# Example defensive rule for a lab sensor. This flags HTTP POST requests to a
+# placeholder path used only in synthetic traffic; it is NOT a Zeus signature.
+alert http any any -> any any (msg:"LAB Suspicious HTTP POST to synthetic submit path"; flow:established,to_server; http.method; content:"POST"; http.uri; content:"/submit"; sid:9900001; rev:1;)

@@ -1,0 +1,37 @@
+{
+  "file_name": "sample_artifact.txt",
+  "size_bytes": 293,
+  "sha256": "45daf0383dddc2c598ead0c932ef74d462c49b5400eee5de8bcdb20953910539",
+  "pe_header": false,
+  "printable_string_count": 10,
+  "strings_preview": [
+    "SAFE SYNTHETIC ARTIFACT ",
+    " NOT EXECUTABLE",
+    "This text file is a benign stand-in used to test read-only artifact triage.",
+    "Strings for detector unit testing only:",
+    "GetAsyncKeyState",
+    "InternetOpenA",
+    "HttpSendRequestA",
+    "RegSetValueExA",
+    "Software\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\Run",
+    "banking form browser"
+  ],
+  "heuristic_indicators": {
+    "possible_keylogging": [
+      "GetAsyncKeyState"
+    ],
+    "possible_http_c2": [
+      "HttpSendRequestA",
+      "InternetOpenA"
+    ],
+    "possible_registry_persistence": [
+      "CurrentVersion\\\\Run",
+      "RegSetValueExA"
+    ],
+    "possible_browser_interaction": [
+      "banking form"
+    ]
+  },
+  "verdict": "REVIEW",
+  "warning": "Heuristic triage only; this output does not identify Zeus or prove maliciousness."
+}
